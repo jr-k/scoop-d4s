@@ -1,26 +1,26 @@
 {
-    "version": "0.49.114",
+    "version": "0.49.115",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/jr-k/d4s/releases/download/v0.49.114/d4s_0.49.114_windows_x86.zip",
+            "url": "https://github.com/jr-k/d4s/releases/download/v0.49.115/d4s_0.49.115_windows_x86.zip",
             "bin": [
                 "d4s.exe"
             ],
-            "hash": "be95b672848d5b807872348ef27f12b4c4ce7e19484dfe9bd0f4a0b09acafc70"
+            "hash": "c2561128fcd8a34f13b2d46550526e344bbca552e7eec367e126e164f599a213"
         },
         "64bit": {
-            "url": "https://github.com/jr-k/d4s/releases/download/v0.49.114/d4s_0.49.114_windows_amd64.zip",
+            "url": "https://github.com/jr-k/d4s/releases/download/v0.49.115/d4s_0.49.115_windows_amd64.zip",
             "bin": [
                 "d4s.exe"
             ],
-            "hash": "8686dea648feb8b1b4d9b7e84667d9f4383b3becec566c4c05d6f398293c9770"
+            "hash": "d11c0a5c459d6d019770a3e5fb80efffa8dacec50abd152408826180a622c7cc"
         },
         "arm64": {
-            "url": "https://github.com/jr-k/d4s/releases/download/v0.49.114/d4s_0.49.114_windows_arm64.zip",
+            "url": "https://github.com/jr-k/d4s/releases/download/v0.49.115/d4s_0.49.115_windows_arm64.zip",
             "bin": [
                 "d4s.exe"
             ],
-            "hash": "ac3c773fa1a0e9f82df8dcecd2ca93d9fb4c22cb197f2afd7d61b9ba8f7e67e9"
+            "hash": "c2353d338293e6f2835cb189123d2641fe5886f7382c2179d5e3bfaac6c13951"
         }
     },
     "homepage": "https://d4scli.io",
